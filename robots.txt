@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://afterword.freshstrategy.ai/sitemap.xml
