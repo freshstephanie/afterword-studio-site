@@ -8,19 +8,14 @@
 .op h3{font-family:var(--d);font-weight:400;color:var(--pur);letter-spacing:-.02em;margin:0}
 .op p{margin:0}
 
-/* C (approved 14.12, refined 14.12 evening). Warm Off-White page; headline and introduction, then a line:
-   the event is a short purple block, "Growing value beyond your event" runs on in the mint-to-bright-green
-   gradient, and the four benefits sit in one row across the full width beneath it. The gradient carries
-   the growth; no stems, no dots, no milestones. */
+/* C (approved 14.12, refined 14.12 evening). Warm Off-White page; headline and introduction, then a thin
+   mint-to-bright-green line (her pick 14.12: no event block, no label) running off the right edge, and the
+   four benefits in one row across the full width beneath it. The gradient carries the growth. */
 .oC{background:var(--off);padding:0 0 7vw}
 .oC .top{padding:6.5vw var(--pad) 0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:6vw;align-items:end}
 .oC h2{font-size:clamp(46px,6vw,104px);max-width:10.5em}
 .oC .intro{max-width:23em}
-.oC .line{margin:6vw 0 0;display:grid;grid-template-columns:var(--pad) 13vw 1fr;height:72px}
-.oC .line .ev{grid-column:2;background:var(--pur);color:#fff;display:flex;align-items:center;padding:0 1.2vw;
- font:500 clamp(13px,1vw,16px)/1 var(--g);letter-spacing:.08em;text-transform:uppercase}
-.oC .line .after{background:linear-gradient(90deg,#88DBBD 0%,#88DBBD 25%,#00FF9F 100%);display:flex;align-items:center;
- padding:0 1.4vw;font:500 clamp(13px,1vw,16px)/1.25 var(--g);letter-spacing:.08em;text-transform:uppercase;color:var(--pur)}
+.oC .line{margin:5.5vw 0 0 var(--pad);height:6px;background:linear-gradient(90deg,#88DBBD 0%,#88DBBD 25%,#00FF9F 100%)}
 .oC ol{list-style:none;margin:0;padding:2.8vw var(--pad) 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3.4vw}
 .oC h3{font-size:clamp(24px,1.95vw,34px);line-height:1.08;white-space:nowrap}
 .oC li p{margin-top:12px;font:500 clamp(15px,1.1vw,18px)/1.5 var(--t);color:var(--ch);max-width:20em}
@@ -28,11 +23,8 @@
  .oC{padding-bottom:56px}
  .oC .top{grid-template-columns:1fr;gap:22px;padding-top:36px}
  .oC h2{font-size:min(11vw,64px)}
- .oC .line{margin-top:44px;grid-template-columns:var(--pad) 28vw 1fr;height:auto;min-height:52px}
- .oC .line .ev{padding:0 10px;font-size:12px;letter-spacing:.06em;white-space:nowrap}
- .oC .line .after{font-size:12px;letter-spacing:.06em}
+ .oC .line{margin-top:40px;height:5px}
  .oC h3{white-space:normal}
- .oC .line .after{padding:9px 12px}
  .oC ol{grid-template-columns:1fr 1fr;gap:30px 28px;padding-top:30px}
 }
 @media(max-width:600px){
@@ -52,7 +44,7 @@
 <img class="hb2" src="img/aiba_cover.webp" alt="AIBA 2026 report: From AI ambition to business value">
 <img class="hb3" src="img/rewire_cover.webp" alt="REWIRE the Organization conference report 2026: The AI-ready organisation. Insights from REWIRE 2026 for leaders of large organisations"></div></div></div>
 <main>
-<section class="op oC" id="opportunity"><div class="top"><h2>Your event is worth more than the days it takes place.</h2><p class="intro">You invest months in bringing together leading experts, curating conversations and attracting the right audience. Yet much of that knowledge remains locked in recordings that few people will ever revisit.</p></div><div class="line" aria-hidden="true"><span class="ev">Your event</span><span class="after">Growing value beyond your event</span></div><ol><li><h3>Expand your reach</h3><p>Bring the knowledge to those who could not attend.</p></li><li><h3>Deepen engagement</h3><p>Give your community a reason to return throughout the year. For associations, create lasting membership value.</p></li><li><h3>Build authority</h3><p>Become the reference point for the conversations shaping your industry.</p></li><li><h3>Generate new revenue</h3><p>Create new sponsorship propositions and opportunities to monetise your event’s knowledge.</p></li></ol></section>
+<section class="op oC" id="opportunity"><div class="top"><h2>Your event is worth more than the days it takes place.</h2><p class="intro">You invest months in bringing together leading experts, curating conversations and attracting the right audience. Yet much of that knowledge remains locked in recordings that few people will ever revisit.</p></div><div class="line" aria-hidden="true"></div><ol><li><h3>Expand your reach</h3><p>Bring the knowledge to those who could not attend.</p></li><li><h3>Deepen engagement</h3><p>Give your community a reason to return throughout the year. For associations, create lasting membership value.</p></li><li><h3>Build authority</h3><p>Become the reference point for the conversations shaping your industry.</p></li><li><h3>Generate new revenue</h3><p>Create new sponsorship propositions and opportunities to monetise your event’s knowledge.</p></li></ol></section>
 <section class="open" id="publications"><h2>What your event could become.</h2><p class="lede">Your event gathers the expertise. We turn it into original insight across three editorial families: flagship publications, focused briefings and editorial series. Here is a real report we made for one conference, and two concept editions that show what yours could become.</p></section>
 <section class="ed f1"><div><p class="kind">Flagship publications · Flagship report</p><h3>Lead the conversation in your field</h3><p class="say">From AIBA 2026, an AI business conference in Poland: the defining ideas, set beside outside research, with three original frameworks. 33 pages, under the organiser’s brand.</p><div class="gain"><b>Authority, and a longer return on your event</b>A reference that your audience, partners and policymakers can quote long after the closing session.</div><button class="open-b" type="button" data-open="report" aria-label="See sample pages: flagship report"><i></i><span>See sample pages</span></button></div><div class="art"><div class="sp"><img src="img/p4.jpg" alt="Report page: the three frameworks of the report, and a note from the authors"><img src="img/p5.jpg" alt="Report page: Poland’s AI opportunity, with Statistics Poland data"></div><img class="cv" src="img/p1.jpg" alt=""></div></section>
 <section class="ed f2 dark"><div><p class="kind">Focused briefings · Executive briefing <span class="tag">Concept edition</span></p><h3>Put your event on the board table</h3><p class="say">Five decisions about investing in AI, each on a double page. Each ends with the question a leader should ask before approving the budget.</p><div class="gain"><b>A stronger sponsorship proposition</b>A short edition a partner can support, and hand to its own clients.</div><button class="open-b" type="button" data-open="briefing" aria-label="See sample pages: executive briefing"><i></i><span>See sample pages</span></button></div><div class="art"><div class="sp one"><img src="img/brief_spread.webp" alt="Briefing spread: Decide what an hour saved is for"></div><img class="cv" src="img/brief_cover_v4.webp" alt=""></div></section>
